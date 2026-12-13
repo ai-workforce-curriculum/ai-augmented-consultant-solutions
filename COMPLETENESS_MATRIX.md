@@ -2,21 +2,21 @@
 
 AI Workforce Curriculum · Level 30 · [learning](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning) · [solutions](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
-**Overall: 50%**
+**Overall: 58%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `░░░░░░░░░░` 0% | 0/46 exercises solved |
+| Solutions | `██░░░░░░░░` 15% | 7/46 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-role-ladder-and-engagement-contract` | ✅ Complete | 18,485 | 5 | 3 | — | 0/3 |
-| `mod-102-hypothesis-driven-consulting-with-ai-copilots` | ✅ Complete | 24,475 | 5 | 4 | — | 0/4 |
+| `mod-101-role-ladder-and-engagement-contract` | ✅ Complete | 18,485 | 5 | 3 | — | 3/3 |
+| `mod-102-hypothesis-driven-consulting-with-ai-copilots` | ✅ Complete | 24,475 | 5 | 4 | — | 4/4 |
 | `mod-103-ai-augmented-research-and-competitive-intelligence` | ✅ Complete | 23,757 | 5 | 4 | — | 0/4 |
 | `mod-104-ai-augmented-interviews-and-qualitative-synthesis` | ✅ Complete | 26,715 | 5 | 4 | — | 0/4 |
 | `mod-105-ai-augmented-quantitative-analysis-and-modelling` | ✅ Complete | 25,342 | 5 | 4 | — | 0/4 |
