@@ -6,3 +6,4 @@
 |---|---|---|---|
 | 2026-12-11 | `fill-mod-101-role-ladder-and-engagement-contract-solutions` | `mod-101-role-ladder-and-engagement-contract` | Fill mod-101-role-ladder-and-engagement-contract module exercise solutions |
 | 2026-12-12 | `fill-mod-102-hypothesis-driven-consulting-with-ai-copilots-solutions` | `mod-102-hypothesis-driven-consulting-with-ai-copilots` | Fill mod-102-hypothesis-driven-consulting-with-ai-copilots module exercise solutions |
+| 2026-12-13 | `fill-mod-103-ai-augmented-research-and-competitive-intelligence-solutions` | `mod-103-ai-augmented-research-and-competitive-intelligence` | Fill mod-103-ai-augmented-research-and-competitive-intelligence module exercise solutions |
