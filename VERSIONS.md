@@ -10,3 +10,4 @@
 | 2026-12-15 | `fill-mod-105-ai-augmented-quantitative-analysis-and-modelling-solutions` | `mod-105-ai-augmented-quantitative-analysis-and-modelling` | Fill mod-105-ai-augmented-quantitative-analysis-and-modelling module exercise solutions |
 | 2026-12-14 | `fill-mod-104-ai-augmented-interviews-and-qualitative-synthesis-solutions` | `mod-104-ai-augmented-interviews-and-qualitative-synthesis` | Fill mod-104-ai-augmented-interviews-and-qualitative-synthesis module exercise solutions |
 | 2026-12-15 | `fill-mod-106-ai-augmented-deliverable-craft-solutions` | `mod-106-ai-augmented-deliverable-craft` | Fill mod-106-ai-augmented-deliverable-craft module exercise solutions |
+| 2026-12-16 | `fill-mod-107-workshop-and-facilitation-design-with-ai-assistants-solutions` | `mod-107-workshop-and-facilitation-design-with-ai-assistants` | Fill mod-107-workshop-and-facilitation-design-with-ai-assistants module exercise solutions |
