@@ -13,3 +13,4 @@
 | 2026-12-16 | `fill-mod-107-workshop-and-facilitation-design-with-ai-assistants-solutions` | `mod-107-workshop-and-facilitation-design-with-ai-assistants` | Fill mod-107-workshop-and-facilitation-design-with-ai-assistants module exercise solutions |
 | 2026-12-17 | `fill-mod-108-client-side-ai-policy-and-vendor-selection-solutions` | `mod-108-client-side-ai-policy-and-vendor-selection` | Fill mod-108-client-side-ai-policy-and-vendor-selection module exercise solutions |
 | 2026-12-18 | `fill-mod-109-honest-uncertainty-and-anti-hallucination-solutions` | `mod-109-honest-uncertainty-and-anti-hallucination` | Fill mod-109-honest-uncertainty-and-anti-hallucination module exercise solutions |
+| 2026-12-18 | `fill-mod-110-engagement-economics-and-ai-leverage-solutions` | `mod-110-engagement-economics-and-ai-leverage` | Fill mod-110-engagement-economics-and-ai-leverage module exercise solutions |
