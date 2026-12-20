@@ -15,3 +15,4 @@
 | 2026-12-18 | `fill-mod-109-honest-uncertainty-and-anti-hallucination-solutions` | `mod-109-honest-uncertainty-and-anti-hallucination` | Fill mod-109-honest-uncertainty-and-anti-hallucination module exercise solutions |
 | 2026-12-18 | `fill-mod-110-engagement-economics-and-ai-leverage-solutions` | `mod-110-engagement-economics-and-ai-leverage` | Fill mod-110-engagement-economics-and-ai-leverage module exercise solutions |
 | 2026-12-20 | `fill-mod-111-change-management-for-client-side-ai-adoption-solutions` | `mod-111-change-management-for-client-side-ai-adoption` | Fill mod-111-change-management-for-client-side-ai-adoption module exercise solutions |
+| 2026-12-20 | `fill-mod-112-career-ladder-and-next-step-positioning-solutions` | `mod-112-career-ladder-and-next-step-positioning` | Fill mod-112-career-ladder-and-next-step-positioning module exercise solutions |
